@@ -1,0 +1,13 @@
+parcela,especie,dap_cm,altura_m,coordenada_x,coordenada_y
+P01,Nothofagus dombeyi,45.2,18.5,345120.0,5234560.0
+P01,Fitzroya cupressoides,78.5,,345125.0,5234565.0
+P01,Araucaria araucana,52.1,25.3,,5234570.0
+P01,Nothofagus pumilio,38.7,,345135.0,5234575.0
+P02,Araucaria araucana,41.3,22.7,345230.0,5234660.0
+P02,Nothofagus pumilio,49.6,,345235.0,5234665.0
+P02,Austrocedrus chilensis,35.8,19.2,345240.0,5234670.0
+P02,Nothofagus alpina,42.1,21.4,345245.0,
+P03,Austrocedrus chilensis,47.3,23.8,345340.0,5234760.0
+P03,Nothofagus alpina,,17.9,345345.0,5234765.0
+P03,Nothofagus dombeyi,51.2,24.6,345350.0,5234770.0
+P03,Fitzroya cupressoides,68.9,29.3,345355.0,5234775.0
